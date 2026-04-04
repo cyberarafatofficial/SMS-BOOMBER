@@ -39,11 +39,11 @@ It is built for learning UI design, terminal scripting, and ethical hacking conc
 
 🚀 Installation (Basic)
 
-pkg update && pkg upgrade
-pkg install python
-git clone https://github.com/cyberarafat009/SMS-BOOMBER.git
-cd SMS-BOOMBER
-python main.py
+-pkg update && pkg upgrade
+-pkg install python
+-git clone https://github.com/cyberarafat009/SMS-BOOMBER.git
+-cd SMS-BOOMBER
+-python main.py
 
 ---
 
