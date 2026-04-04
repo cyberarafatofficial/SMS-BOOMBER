@@ -1,13 +1,11 @@
-⚡ ETHICAL HACKERS BD - Cyber Toolkit
-
-«🚀 A terminal-based cyber toolkit interface designed for educational and demonstration purposes.»
-
+⚡ ETHICAL HACKERS BD - Explore Cyber Zone
 ---
 
 📌 About This Project
 
-ETHICAL HACKERS BD is a stylish Termux-based interface that simulates a cyber tool environment.
-It is built for learning UI design, terminal scripting, and ethical hacking concepts.
+ETHICAL HACKERS BD presents a Termux-based SMS Bomber tool that simulates an automated messaging environment.
+
+This project is built for educational purposes, focusing on Python scripting, terminal automation, and basic ethical hacking concepts in a controlled setup.
 
 ---
 
