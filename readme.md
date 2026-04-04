@@ -19,11 +19,10 @@ This project is built for educational purposes, focusing on Python scripting, te
 
 ⚙️ Features
 
-- 💻 Hacker-style terminal UI
+- 💻 60+ API Integrated 
 - ⚡ Fast and lightweight
-- 🎨 Clean ASCII design
-- 📱 Mobile-friendly (Termux supported)
-- 🔐 Educational cyber interface
+- 🎨 Clean  design
+- 👤 User Friendly (Termux supported)
 
 ---
 
