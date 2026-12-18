@@ -1,72 +1,121 @@
-⚡ ETHICAL HACKERS BD - Explore Cyber Zone
----
+<div align="center">
 
-📌 About This Project
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=700&lines=%E2%9A%A1+ETHICAL+HACKERS+BD+%E2%9A%A1;Explore+The+Cyber+Zone+%F0%9F%94%A5;Termux+SMS+Bomber+Tool+%F0%9F%93%B1" alt="Typing SVG" />
 
-ETHICAL HACKERS BD presents a Termux-based SMS Bomber tool that simulates an automated messaging environment.
+<br/>
 
-This project is built for educational purposes, focusing on Python scripting, terminal automation, and basic ethical hacking concepts in a controlled setup.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=android&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![License](https://img.shields.io/badge/License-Educational-red?style=for-the-badge)
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-👨‍💻 Developer Info
-
-- Owner   : Cyber Arafat
-- Channel : ETHICAL HACKERS ᴮᴰ
-- Telegram: @Ethical_Hackers_BD
-
----
-
-⚙️ Features
-
-- 💻 60+ API Integrated 
-- ⚡ Fast and lightweight
-- 🎨 Clean  design
-- 👤 User Friendly (Termux supported)
+</div>
 
 ---
 
-🛠️ Built With
+<div align="center">
 
-- Python 🐍
-- Termux 📱
-- Bash / CLI scripting
+## 📌 About This Project
 
----
+</div>
 
-🚀 Installation (Basic)
+**⚡ ETHICAL HACKERS BD** presents a **Termux-based SMS Bomber tool** that simulates an automated messaging environment.
 
-- pkg update && pkg upgrade
-- pkg install python
-- git clone https://github.com/cyberarafat009/SMS-BOOMBER.git
-- cd SMS-BOOMBER
-- python main.py
+> 🎯 This project is built for **educational purposes**, focusing on:
+> - 🐍 Python scripting
+> - 💻 Terminal automation
+> - 🛡️ Basic ethical hacking concepts in a controlled setup
 
----
-
-⚠️ Disclaimer
-
-This tool is created for EDUCATIONAL PURPOSE only.
-Do not use for illegal activities.
-The developer is not responsible for any misuse.
-Always respect others' privacy and local laws.
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%">
+</div>
 
 ---
 
-🌐 Connect With Us
+<div align="center">
 
-📢 Telegram Channel: https://t.me/Ethical_Hackers_BD
+## 👨‍💻 Developer Info
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+
+### 🧑‍💻 Owner
+**Cyber Arafat**
+
+</td>
+<td align="center" width="33%">
+
+### 📢 Channel
+**ETHICAL HACKERS ᴮᴰ**
+
+</td>
+<td align="center" width="33%">
+
+### 💬 Telegram
+**@Ethical_Hackers_BD**
+
+</td>
+</tr>
+</table>
 
 ---
 
-⭐ Support
+<div align="center">
 
-If you like this project, consider supporting by joining our Telegram channel and sharing with others!
+## ⚙️ Features
+
+</div>
+
+| Feature | Description |
+|:---:|:---|
+| 💻 **60+ APIs** | Integrated multi-API support |
+| ⚡ **Fast & Lightweight** | Optimized for quick execution |
+| 🎨 **Clean Design** | Simple and readable CLI interface |
+| 👤 **User Friendly** | Fully Termux supported |
+| 📱 **Mobile Ready** | Runs on Android via Termux |
 
 ---
 
-💬 Tagline
+<div align="center">
 
-«"Explore The Cyber Zone" 🔥»
+## 🛠️ Built With
+
+</div>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux&theme=dark" />
+</p>
+
+- 🐍 **Python** — Core scripting language
+- 📱 **Termux** — Mobile terminal environment
+- ⚡ **Bash / CLI** — Shell automation
 
 ---
+
+<div align="center">
+
+## 🚀 Installation
+
+</div>
+
+```bash
+# 1️⃣ Update packages
+pkg update && pkg upgrade -y
+
+# 2️⃣ Install Python
+pkg install python -y
+
+# 3️⃣ Clone the repository
+git clone https://github.com/cyberarafat009/SMS-BOOMBER.git
+
+# 4️⃣ Navigate into the folder
+cd SMS-BOOMBER
+
+# 5️⃣ Run the tool
+python main.py
